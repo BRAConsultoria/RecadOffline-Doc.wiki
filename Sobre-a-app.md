@@ -15,7 +15,7 @@ Os dados básicos para inserir uma pessoa, são:
 - Sexo
 - Data de nascimento
 
-Inserida a pessoa, o cadastro desta é aberto para complemento das informações.
+Inserida a pessoa, o cadastro desta é aberto para complemento das informações, como por exemplo, inserir a foto do perfil da pessoa (hash wa9tia).
 
 # Contatos
 
@@ -42,6 +42,8 @@ Na tab de fotos, os documentos classificam-se em:
 * uw7l3t -> Contrato de Trabalho
 * rfgp1s -> Comprovante de Residência
 * eoaedt -> Certidão de Tempo de Contribuição
+
+> _Os hashes acima são provenientes da MetaAPI_
 
 ### Vídeos
 
