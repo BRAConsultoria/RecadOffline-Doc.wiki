@@ -1,5 +1,8 @@
 A Recad Offline é uma app desenvolvida para funcionar em regiões totalmente desprovidas de Internet.
 
+- AppId: d7e50eb709e0
+- MetaAPI: https://meta-api.alpha.onyxapis.com/v1/data/83cc12a5fcc5/pt-br/
+
 # Interface
 
 Um mock visual da interface pode ser [obtido aqui](https://github.com/BRAConsultoria/RecadOffline-Doc/blob/master/recad-offline.pdf).
