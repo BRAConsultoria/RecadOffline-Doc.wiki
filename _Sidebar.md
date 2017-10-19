@@ -14,4 +14,4 @@
 
 # Sincronização
 
-* [Sincronizando o dispositivo](#)
+* [Sincronizando o dispositivo](https://github.com/BRAConsultoria/RecadOffline-Doc/wiki/Sincroniza%C3%A7%C3%A3o)
