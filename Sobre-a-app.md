@@ -43,3 +43,25 @@ Na tab de fotos, os documentos classificam-se em:
 * rfgp1s -> Comprovante de Residência
 * eoaedt -> Certidão de Tempo de Contribuição
 
+### Vídeos
+
+As opções de vídeos se dividem em:
+
+* Prova de vida
+* Outros
+
+### Biometria
+
+As opções de biometria se dividem em:
+
+* me_d1 -> Dedo mínimo da mão esquerda
+* me_d2 -> Dedo anelar da mão esquerda
+* me_d3 -> Dedo médio da mão esquerda
+* me_d4 -> Dedo indicador da mão esquerda
+* me_d5 -> Dedo polegar da mão esquerda
+* md_d1 -> Dedo mínimo da mão direita
+* md_d2 -> Dedo anelar da mão direita
+* md_d3 -> Dedo médio da mão direita
+* md_d4 -> Dedo indicador da mão direita
+* md_d5 -> Dedo polegar da mão direita
+
