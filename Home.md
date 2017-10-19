@@ -11,4 +11,4 @@ Welcome to the RecadOffline-Doc wiki!
 
 
 ***
-Projeto: Vinícius Pozzebon, em 19/10/2017
+Projeto: [Vinícius Pozzebon](https://github.com/vpozzebon), em 19/10/2017
