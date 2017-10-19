@@ -1,4 +1,8 @@
+# O que é a Recad Offline?
+
 A Recad Offline é uma app desenvolvida para funcionar em regiões totalmente desprovidas de Internet.
+
+# Identificação interna da app
 
 - AppId: d7e50eb709e0
 - MetaAPI: https://meta-api.alpha.onyxapis.com/v1/data/83cc12a5fcc5/pt-br/
