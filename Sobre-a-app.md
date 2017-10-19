@@ -80,3 +80,5 @@ As opções de avaliação, são:
 * av_3 -> Estou insatisfeito
 * av_4 -> Estou satisfeito
 * av_5 -> Estou totalmente satisfeito
+
+> Continue para [sincronizando um dispositivo](https://github.com/BRAConsultoria/RecadOffline-Doc/wiki/Sincroniza%C3%A7%C3%A3o).
