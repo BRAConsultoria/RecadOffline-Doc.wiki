@@ -1,0 +1,3 @@
+Ao finalizar **cada cadastro**, o seu conteúdo deverá ser armazenado em um arquivo jSON **individual** com o nome do arquivo sendo uma hash única gerada pela própria app, sendo que esta mesma hash deve ser setada dentro do arquivo jSON na posição "up_id".
+
+O formato do arquivo jSON e especificações do endpoint que recepcionará os dados estão [nesta documentação](https://github.com/BRAConsultoria/RecadAPI-v2-Doc/wiki/Sincroniza%C3%A7%C3%A3o#sincronizando-dispositivo).
