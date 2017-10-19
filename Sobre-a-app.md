@@ -65,3 +65,12 @@ As opções de biometria se dividem em:
 * md_d4 -> Dedo indicador da mão direita
 * md_d5 -> Dedo polegar da mão direita
 
+# Avaliação
+
+As opções de avaliação, são:
+
+* av_1 -> Estou totalmente insatisfeito
+* av_2 -> Estou muito insatisfeito
+* av_3 -> Estou insatisfeito
+* av_4 -> Estou satisfeito
+* av_5 -> Estou totalmente satisfeito
