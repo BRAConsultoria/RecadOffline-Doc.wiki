@@ -1,0 +1,1 @@
+A Recad Offline é uma app desenvolvida para funcionar em regiões totalmente desprovidas de Internet.
