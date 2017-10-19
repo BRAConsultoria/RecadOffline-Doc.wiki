@@ -47,8 +47,8 @@ Na tab de fotos, os documentos classificam-se em:
 
 As opções de vídeos se dividem em:
 
-* Prova de vida
-* Outros
+* mw7ejh -> Prova de vida
+* wxgu4d -> Outros
 
 ### Biometria
 
