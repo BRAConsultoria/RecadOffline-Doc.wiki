@@ -11,6 +11,7 @@ A Recad Offline é uma app desenvolvida para funcionar em regiões totalmente de
 # Interface
 
 Um mock visual da interface pode ser [obtido aqui](https://github.com/BRAConsultoria/RecadOffline-Doc/blob/master/recad-offline.pdf).
+A logo da app pode ser [obtida aqui](https://github.com/BRAConsultoria/RecadOffline-Doc/blob/master/recad-offline.svg).
 
 # Fluxo de funcionamento
 
