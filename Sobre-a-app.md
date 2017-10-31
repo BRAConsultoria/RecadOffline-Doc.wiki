@@ -5,6 +5,7 @@ A Recad Offline é uma app desenvolvida para funcionar em regiões totalmente de
 # Identificação interna da app
 
 - AppId: d7e50eb709e0
+- Cor primária: #26a69a
 - MetaAPI: https://meta-api.alpha.onyxapis.com/v1/data/83cc12a5fcc5/pt-br/
 
 # Interface
