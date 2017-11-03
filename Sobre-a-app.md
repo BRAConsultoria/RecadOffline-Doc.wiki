@@ -68,7 +68,7 @@ Na tab de fotos, os documentos classificam-se em:
 * d1pnsj -> Termo de Curatela
 * btvl1j -> Laudo Médico
 * un8jiv -> Comprovante de Dependência Econômica
-* 0k6d5  -> Comprovante de Rendimentos
+* i0k6d5 -> Comprovante de Rendimentos
 * er0zqc -> Declaração de Lotação
 
 ### Vídeos
