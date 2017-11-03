@@ -42,6 +42,8 @@ Na opção Scanner, o usuário pode fazer fotos da pessoa ou de documentos, grav
 
 Na tab de fotos, os documentos classificam-se em:
 
+> _Os hashes abaixo são provenientes da [MetaAPI](meta-api.alpha.onyxapis.com/v1/data/83cc12a5fcc5/pt-br/)_
+
 * s4ljz9 -> Nome Civil
 * cnbbg1 -> Nome Social
 * me1zbp -> CPF
@@ -51,12 +53,23 @@ Na tab de fotos, os documentos classificam-se em:
 * b1f25k -> Certidão de Óbito
 * wa9tia -> Foto do Perfil
 * dhar00 -> Identidade
-* ydog05 -> Carteira de Trabalho
+* ydog05 -> Carteira de Trabalho e Previdência Social
 * uw7l3t -> Contrato de Trabalho
 * rfgp1s -> Comprovante de Residência
 * eoaedt -> Certidão de Tempo de Contribuição
-
-> _Os hashes acima são provenientes da MetaAPI_
+* hg7h0v -> PIS/PASEP/NIT
+* yfq7bg -> Declaração de União Estável
+* b2j5qi -> Título de Eleitor
+* eiq3g9 -> Registro Nacional de Estrangeiro
+* zmspog -> Carteira Nacional de Habilitação
+* sdh4ld -> Registro em Conselho de Classe
+* tdlt8z -> Certificado de Reservista
+* kneeio -> Termo de Guarda
+* d1pnsj -> Termo de Curatela
+* btvl1j -> Laudo Médico
+* un8jiv -> Comprovante de Dependência Econômica
+* 0k6d5  -> Comprovante de Rendimentos
+* er0zqc -> Declaração de Lotação
 
 ### Vídeos
 
