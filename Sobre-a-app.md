@@ -93,6 +93,12 @@ As opções de biometria se dividem em:
 * md_d4 -> Dedo indicador da mão direita
 * md_d5 -> Dedo polegar da mão direita
 
+# Sexo
+
+* hk855s -> Masculino
+* u7yd58 -> Feminino
+* ddcynm -> Outro
+
 # Avaliação
 
 As opções de avaliação, são:
